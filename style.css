@@ -1,0 +1,33 @@
+body {
+    font-family:Arial, Helvetica,;
+    margin: 0;
+}
+
+/* Sections style */
+header, footer {
+    background: blueviolet;
+    text-align: center;
+    padding: 10px;
+}
+
+.sidebar {
+    background:bisque;
+    padding: 10px;
+}
+
+.content {
+    background: #f4f4f4;
+    padding: 10px;
+}
+
+/* Desktop layout */
+.container {
+    display: flex;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
